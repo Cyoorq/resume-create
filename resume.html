@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        /* Modern Professional Resume Style */
+:root {
+    --primary-color: #2c3e50;
+    --text-color: #333;
+    --secondary-text: #666;
+    --border-color: #ddd;
+    --background: #f4f7f6;
+    --container-bg: #ffffff;
+    --link-color: #2980b9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--text-color);
+    background: var(--background);
+    font-family: "Inter", "Segoe UI", Roboto, "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+#resume {
+    margin: 0 auto;
+    max-width: 900px;
+    padding: 50px 70px;
+    background: var(--container-bg);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Header Section */
+h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+}
+
+h1 + ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--secondary-text);
+}
+
+h1 + ul > li {
+    display: inline-block;
+}
+
+h1 + ul > li:not(:last-child):after {
+    content: "|";
+    margin: 0 12px;
+    color: #ccc;
+}
+
+h1 + ul a {
+    color: var(--secondary-text);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+h1 + ul a:hover {
+    color: var(--link-color);
+}
+
+/* Summary */
+h1 + ul + p {
+    font-size: 1.05rem;
+    color: #444;
+    text-align: justify;
+    margin: 1.5rem 0 2rem 0;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1.5rem;
+}
+
+/* Section Headers */
+h2 {
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin: 2.5rem 0 0.8rem 0;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid var(--primary-color);
+    display: flex;
+    align-items: center;
+}
+
+h2:after {
+    content: "";
+    flex: 1;
+    margin-left: 1rem;
+    height: 1px;
+    background: var(--border-color);
+}
+
+/* Experience & Education Items */
+h3 {
+    font-size: 1.1rem;
+    margin: 1.2rem 0 0.4rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    color: #000;
+}
+
+h3 span:last-child {
+    font-size: 0.9rem;
+    font-weight: normal;
+    color: var(--secondary-text);
+}
+
+p {
+    margin: 0 0 0.6rem 0;
+}
+
+ul {
+    padding-left: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+ul li {
+    margin-bottom: 0.4rem;
+    position: relative;
+}
+
+/* Skills Section */
+p:has(strong) {
+    margin-top: 1rem;
+}
+
+strong {
+    color: var(--primary-color);
+}
+
+/* Print Optimization */
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+    #resume {
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        max-width: none;
+    }
+    a {
+        text-decoration: none;
+        color: var(--text-color);
+    }
+    @page {
+        size: A4;
+        margin: 1.5cm 2cm;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 800px) {
+    body {
+        padding: 0;
+        background: #fff;
+    }
+    #resume {
+        padding: 30px 20px;
+        box-shadow: none;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+    h3 {
+        flex-direction: column;
+    }
+    h3 span:last-child {
+        margin-top: 2px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>姓名</h1>
+<ul>
+<li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#101;&#109;&#97;&#105;&#108;&#64;&#101;&#120;&#97;&#109;&#112;&#108;&#101;&#46;&#99;&#111;&#109;">&#101;&#109;&#97;&#105;&#108;&#64;&#101;&#120;&#97;&#109;&#112;&#108;&#101;&#46;&#99;&#111;&#109;</a></li>
+<li>138-0000-0000</li>
+<li><a href="https://github.com/username">GitHub</a></li>
+</ul>
+<p>这里是一段简短的个人总结。具备某某领域的专业背景，拥有 X 年相关行业研发经验。对前沿技术具备强烈的探索热情，期望在某某领域从事具有挑战性的工作。</p>
+<h2>教育背景</h2>
+<h3><span>某某大学  某某专业  本科</span> <span>20XX &ndash; 20XX</span></h3>
+<h2>工作经历</h2>
+<h3><span>某某公司  某某部门  岗位名称</span>  <span>20XX &ndash; 至今</span></h3>
+<ul>
+<li>负责某某系统的设计与开发。</li>
+<li>优化了某某流程，提升了 X% 的效率。</li>
+</ul>
+<h2>项目经历</h2>
+<h3><span>项目名称一</span> <span>20XX &ndash; 20XX</span></h3>
+<p>角色：核心开发工程师</p>
+<p>核心技术： 技术 A, 技术 B, 技术 C</p>
+<p>项目描述： 该项目旨在解决某某问题。在项目中负责了某某模块的设计，攻克了某某技术难点。</p>
+<h3><span>项目名称二</span> <span>20XX &ndash; 20XX</span></h3>
+<p>角色：项目负责人</p>
+<p>核心技术： 技术 D, 技术 E, 技术 F</p>
+<p>项目描述： 这是一个关于某某的平台。主导了系统的架构设计和性能调优，实现了某某功能的自动化。</p>
+<h2>技能列表</h2>
+<ul>
+<li><strong>编程语言</strong>：熟悉 Python, Java, C++ 等。</li>
+<li><strong>专业技能</strong>：掌握某某框架，熟悉某某协议。</li>
+<li><strong>软技能</strong>：具备良好的团队协作能力和沟通能力。</li>
+</ul>
+    </div>
+</body>
+</html>
+        
